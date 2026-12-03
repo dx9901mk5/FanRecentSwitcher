@@ -24,6 +24,7 @@
     <h2>二、敏感權限使用說明</h2>
     <ul>
       <li><strong>無障礙服務（<code>BIND_ACCESSIBILITY_SERVICE</code>）</strong>：用於偵測前景應用程式視窗與輸入法顯示狀態、建立最近任務列表、在您開啟扇形切換器時產生暫時性縮圖（僅存於記憶體）、執行您指派的系統導覽動作（返回、主畫面、最近任務、通知欄、分割畫面、鎖定螢幕、截圖等），以及偵測系統 Dock 的顯示狀態。相關資料不會傳出裝置。</li>
+      <li><strong>負一屏資訊頁的無障礙服務（第 5 分頁「負一屏」）</strong>：僅用於判斷目前是否位於原廠桌面首頁、App 清單、長按選單或多工畫面，以便決定是否顯示或隱藏覆蓋式搜尋列，以及是否允許左半邊右滑叫出 Google 資訊頁。判斷時會在記憶體中讀取桌面介面的少量文字與無障礙描述（例如「全部應用程式」「解除安裝」），僅用於比對，<strong>不儲存、不記錄、不傳出裝置</strong>。本 App 不讀取一般 App 的螢幕內容或輸入的文字。</li>
       <li><strong>使用情況存取（<code>PACKAGE_USAGE_STATS</code>）</strong>：僅在裝置上判斷最近開啟或已關閉的 App。</li>
       <li><strong>顯示在其他應用程式上層（<code>SYSTEM_ALERT_WINDOW</code>）</strong>：繪製懸浮球、側邊欄、邊緣感應區、扇形選單與透明懸浮桌面。</li>
       <li><strong>通知（<code>POST_NOTIFICATIONS</code>）</strong>：僅用於顯示前景服務運作狀態。本 App <strong>不申請通知存取權</strong>，無法讀取任何通知內容。</li>
@@ -50,6 +51,7 @@
     <p><strong>FanRecentGesture</strong> (<code>com.fanrecent.switcher</code>) runs on your device. The developer does <strong>not</strong> collect, sell or share personal data, screen content, app usage or notification content. There are no ads or analytics.</p>
     <ul>
       <li><strong>AccessibilityService API</strong>: detects the foreground app and keyboard visibility, builds the recent-app list, creates temporary in-memory previews, performs the navigation actions you assign, and detects system Dock visibility. Nothing leaves the device.</li>
+      <li><strong>Native Overlay (Tab 5, "Minus One")</strong>: used only to tell whether the stock home screen, app drawer, long-press menu or recents is in front, so the search bar can be shown or hidden and the left-edge swipe can open the Google feed. While checking, it reads a small amount of launcher UI text and accessibility labels in memory (for example "All apps" or "Uninstall") purely for matching. It does <strong>not</strong> store, log or send them off the device, and it does not read content of other apps.</li>
       <li><strong>Usage Stats</strong>: used on-device to tell which apps are recently used or closed.</li>
       <li><strong>Overlay</strong>: draws the floating ball, sidebar, edge zones, fan menus and transparent desktops.</li>
       <li><strong>Notifications</strong>: foreground service status only. The app does not request notification access.</li>
