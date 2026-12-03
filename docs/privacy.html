@@ -28,6 +28,7 @@
         <ul>
           <li>您標記「第一首頁」或「負一屏」時，該頁的識別資訊（可能包含幾個桌面圖示名稱）會存在裝置上，用來辨識該頁。</li>
           <li>3.10.0 至 3.10.2 版會在裝置上的 App 專屬資料夾寫入除錯記錄（前景 App 套件名稱、畫面狀態與時間）；在搜尋列點選智慧鏡頭時，也可能讀取 Google App 畫面上的按鈕文字並代為點選鏡頭按鈕。</li>
+          <li>安裝 FRG-Key 並啟用 Shizuku 後，您可選擇以 Shizuku 的權限連接 Google App，在桌面上顯示 Google 資訊頁；內容由 Google App 顯示，本 App 不讀取。</li>
           <li>開發者不會收到上述資料。開啟資訊頁、語音或鏡頭時會啟動 Google App 或 Google 網頁，其資料處理適用 Google 的隱私權政策。</li>
         </ul>
       </li>
@@ -57,7 +58,7 @@
     <p><strong>FanRecentGesture</strong> (<code>com.fanrecent.switcher</code>) runs on your device. The developer does <strong>not</strong> collect, sell or share personal data, screen content, app usage or notification content. There are no ads or analytics.</p>
     <ul>
       <li><strong>AccessibilityService API</strong>: detects the foreground app and keyboard visibility, builds the recent-app list, creates temporary in-memory previews, performs the navigation actions you assign, and detects system Dock visibility. Nothing leaves the device.</li>
-      <li><strong>Accessibility service for the "Minus One" tab (optional, enabled separately)</strong>: detects whether the home screen, app drawer, long-press menu or recents is showing, to show or hide the search bar. It reads the foreground app's package name and text on the launcher screen. If you mark a home page, its identifier (which may include a few icon names) is saved on the device. Versions 3.10.0 to 3.10.2 also write a debug log (foreground package names, screen state and times) to the app's own folder on the device and, when you tap Lens on the search bar, may read button text in the Google app and tap its Lens button for you. The developer does not receive this data. Opening the feed, voice search or Lens starts the Google app or a Google web page, which is covered by Google's privacy policy.</li>
+      <li><strong>Accessibility service for the "Minus One" tab (optional, enabled separately)</strong>: detects whether the home screen, app drawer, long-press menu or recents is showing, to show or hide the search bar. It reads the foreground app's package name and text on the launcher screen. If you mark a home page, its identifier (which may include a few icon names) is saved on the device. Versions 3.10.0 to 3.10.2 also write a debug log (foreground package names, screen state and times) to the app's own folder on the device and, when you tap Lens on the search bar, may read button text in the Google app and tap its Lens button for you. With FRG-Key and Shizuku enabled, you can choose to connect to the Google app through Shizuku to show the Google feed over the home screen; the content is drawn by the Google app and this app does not read it. The developer does not receive this data. Opening the feed, voice search or Lens starts the Google app or a Google web page, which is covered by Google's privacy policy.</li>
       <li><strong>Usage Stats</strong>: used on-device to tell which apps are recently used or closed.</li>
       <li><strong>Overlay</strong>: draws the floating ball, sidebar, edge zones, fan menus and transparent desktops.</li>
       <li><strong>Notifications</strong>: foreground service status only. The app does not request notification access.</li>
