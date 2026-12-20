@@ -13,11 +13,11 @@
 </head>
 <body>
   <h1>FanRecentGesture 隱私權政策 / Privacy Policy</h1>
-  <p>最後更新日期 / Last Updated: 2026-11-29</p>
+  <p>最後更新日期 / Last Updated: 2026-12-20</p>
 
   <div class="card">
     <h2>一、核心原則</h2>
-    <p><strong>FanRecentGesture</strong>（<code>com.fanrecent.switcher</code>）的功能在您的裝置上運作。開發者<strong>不會</strong>收集、出售或分享您的個人資料、螢幕畫面內容、App 使用紀錄或通知內容，本 App 也沒有廣告或分析追蹤工具。</p>
+    <p><strong>FanRecentGesture</strong>（<code>com.fanrecent.switcher</code>）的功能在您的裝置上運作。開發者<strong>不會</strong>收集、出售或分享您的個人資料、螢幕畫面內容、App 使用紀錄或通知內容，本 App 也沒有廣告或分析追蹤工具。唯一的例外是您主動使用「寄出 log 給開發者」時寄來的診斷紀錄，見第五節。</p>
   </div>
 
   <div class="card">
@@ -54,8 +54,19 @@
   </div>
 
   <div class="card">
-    <h2>五、English Summary</h2>
-    <p><strong>FanRecentGesture</strong> (<code>com.fanrecent.switcher</code>) runs on your device. The developer does <strong>not</strong> collect, sell or share personal data, screen content, app usage or notification content. There are no ads or analytics.</p>
+    <h2>五、診斷紀錄（log）與「寄出 log 給開發者」</h2>
+    <ul>
+      <li><strong>裝置上的紀錄</strong>：自 3.13.1 版起，App 會在自己的私有資料夾（其他 App 無法讀取）保存運作紀錄，用來排查問題，例如服務啟動與停止、權限與 Shizuku 狀態、錯誤原因與閃退資訊、時間，以及前景 App 的套件名稱。檔案有大小上限，舊內容會自動覆蓋，解除安裝 App 時一併刪除。</li>
+      <li><strong>只有您主動寄出時，開發者才會收到</strong>：在設定中按「寄出 log 給開發者」並同意說明後，App 會整理一份文字檔，開啟 Gmail（或您選的郵件 App）作為附件，收件人為開發者信箱 <code>dx9901mk5@gmail.com</code>。您可以先檢視附件內容，在郵件 App 按下傳送才會寄出；App 本身不會自動上傳任何資料。</li>
+      <li><strong>寄出的內容</strong>：App 版本、手機廠牌與型號、Android 版本、語系、本 App 各項服務與權限的狀態、最近幾次 App 結束的原因、上述運作紀錄，以及本 App 自己的系統紀錄。寄出前，系統、Google、本 App 與手機廠商以外的 App 名稱會轉成代碼，看起來像 email 的字串會被遮蔽。</li>
+      <li><strong>不包含</strong>：聯絡人、訊息、帳號、密碼、位置、照片、螢幕畫面內容、通知內容或您輸入的文字。</li>
+      <li><strong>用途與保存</strong>：寄來的紀錄只用於排查您回報的問題與改善 App，不會出售或分享給第三方，也不會用於廣告。您的 email 地址會隨郵件一起寄給開發者，僅用於回覆您。若要刪除您寄出的紀錄，請寄信到上述信箱告知。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>六、English Summary</h2>
+    <p><strong>FanRecentGesture</strong> (<code>com.fanrecent.switcher</code>) runs on your device. The developer does <strong>not</strong> collect, sell or share personal data, screen content, app usage or notification content. There are no ads or analytics. The only exception is a diagnostic log you choose to send yourself (see below).</p>
     <ul>
       <li><strong>AccessibilityService API</strong>: detects the foreground app and keyboard visibility, builds the recent-app list, creates temporary in-memory previews, performs the navigation actions you assign, and detects system Dock visibility. Nothing leaves the device.</li>
       <li><strong>Accessibility use for "Minus One" (optional)</strong>: since version 3.11.1 it uses the same accessibility service as the main app and runs only after you turn on Minus One and agree (versions 3.10.0 to 3.11.0 used a separate service). It detects whether the home screen, app drawer, long-press menu or recents is showing, to show or hide the search bar. It reads the foreground app's package name and text on the launcher screen. If you mark a home page, its identifier (which may include a few icon names) is saved on the device. Versions 3.10.0 to 3.10.2 also write a debug log (foreground package names, screen state and times) to the app's own folder on the device and, when you tap Lens on the search bar, may read button text in the Google app and tap its Lens button for you. With FRG-Key and Shizuku enabled, you can choose to connect to the Google app through Shizuku to show the Google feed over the home screen; the content is drawn by the Google app and this app does not read it. The developer does not receive this data. Opening the feed, voice search or Lens starts the Google app or a Google web page, which is covered by Google's privacy policy.</li>
@@ -66,6 +77,7 @@
       <li><strong>Purchases and subscriptions</strong>: processed by Google Play under Google's privacy policy. The app never receives your payment details; it only checks purchase status and stores the license type on the device. Cancel subscriptions anytime in Google Play.</li>
       <li><strong>Backups</strong>: written only when you export them, to a location you choose.</li>
       <li><strong>FRG-Key (optional separate app)</strong>: with notification access, it only dismisses system overlay notices about this app, on-device. It contacts GitHub to check for its own updates.</li>
+      <li><strong>Diagnostic log and "Send log to developer"</strong>: since version 3.13.1 the app keeps a size-limited log in its private folder (service start/stop, permission and Shizuku state, error reasons and crashes, times, and foreground app package names); it is deleted when you uninstall. The developer receives it only if you tap "Send log to developer", agree, and then tap send in Gmail or the email app you choose; the app never uploads anything by itself. The report contains the app version, phone maker and model, Android version, language, the state of this app's services and permissions, recent app exit reasons, the log, and this app's own system log. Names of other apps (except system, Google, this app and the phone maker's) are replaced with codes and email-like text is masked. It never contains contacts, messages, accounts, passwords, location, photos, screen content, notification content or anything you typed. Logs are used only to fix problems and improve the app, never sold, shared or used for ads. Your email address is sent along with the email and used only to reply. To have a log you sent deleted, email <code>dx9901mk5@gmail.com</code>.</li>
     </ul>
     <p>Contact: <a href="https://github.com/dx9901mk5/FanRecentSwitcher">https://github.com/dx9901mk5/FanRecentSwitcher</a></p>
   </div>
